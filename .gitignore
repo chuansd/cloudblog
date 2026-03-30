@@ -1,0 +1,10 @@
+.dev.vars
+.cookies.txt
+.wrangler/
+.tmp-wrangler-out.log
+.tmp-wrangler-err.log
+wrangler-debug.err
+wrangler-debug.out
+wrangler-dev.err
+wrangler-dev.out
+node_modules/
